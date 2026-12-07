@@ -1,0 +1,9 @@
+Dataset,Task,Rows used,Features,Tuning,Selected model,CV metric,CV mean,CV std,Test metric,Test (selected),Test (baseline),Overfitting,Runtime (s)
+Diabetes,Regression,442,10,no,Ridge Regression,CV RMSE,55.3742,2.3732,Test RMSE,53.7775,73.2225,Low,3.1
+Diabetes,Regression,442,10,yes,Ridge Regression,CV RMSE,55.3742,2.3732,Test RMSE,53.7775,73.2225,Low,19.3
+Breast cancer,Classification,569,30,no,Logistic Regression,CV F1 (w),0.9735,0.015,Test F1 (w),0.9647,0.489,Low,4.9
+Breast cancer,Classification,569,30,yes,Gradient Boosting,CV F1 (w),0.9735,0.0112,Test F1 (w),0.9645,0.489,Low,33.3
+Wine,Classification,178,13,no,Random Forest,CV F1 (w),0.9793,0.0273,Test F1 (w),1.0,0.2178,Low,4.5
+Wine,Classification,178,13,yes,Random Forest,CV F1 (w),0.9793,0.0273,Test F1 (w),1.0,0.2178,Low,23.3
+Messy passengers,Classification,600,5,no,Logistic Regression,CV F1 (w),0.7166,0.0634,Test F1 (w),0.6979,0.4298,Low,3.7
+Messy passengers,Classification,600,5,yes,Logistic Regression,CV F1 (w),0.7188,0.0671,Test F1 (w),0.7057,0.4298,Low,19.2
